@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Random Color Picker</title>
+<style>
+body{font-family:Arial;background:#f8fafc;padding:30px}
+main{max-width:420px;margin:auto;background:white;padding:25px;border-radius:12px;text-align:center}
+#colorBox{height:180px;border-radius:10px;margin:20px 0}
+button{padding:12px 20px;background:#334155;color:white;border:0;border-radius:6px;cursor:pointer;margin:5px}
+</style>
+</head>
+<body>
+<main>
+<h1>Random Color Picker</h1>
+<div id="colorBox"></div>
+<h2 id="hex">#FFFFFF</h2>
+<button id="generate">Generate Color</button>
+<button id="copy">Copy HEX</button>
+<p id="message"></p>
+</main>
+<script>
+const colorBox=document.getElementById("colorBox");
+const hex=document.getElementById("hex");
+const message=document.getElementById("message");
+
+function generate(){
+const chars="0123456789ABCDEF";
+let color="#";
+for(let i=0;i<6;i++){
+color+=chars[Math.floor(Math.random()*16)];
+}
+hex.textContent=color;
+colorBox.style.backgroundColor=color;
+message.textContent="New color generated.";
+}
+document.getElementById("generate").onclick=generate;
+
+document.getElementById("copy").onclick=async()=>{
+try{
+await navigator.clipboard.writeText(hex.textContent);
+message.textContent="Color code copied.";
+}catch(e){
+message.textContent="Clipboard access unavailable.";
+}
+};
+generate();
+</script>
+</main>
+</body>
+</html>
