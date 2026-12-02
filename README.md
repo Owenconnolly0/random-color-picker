@@ -1,1 +1,12 @@
-# random-color-picker
+# Random Color Picker
+
+A simple tool for generating random colors.
+
+## Features
+- Generate random colors
+- Display color values
+- View color previews
+- Select generated colors
+
+## Purpose
+To help users explore different colors.
