@@ -10,3 +10,5 @@ A simple tool for generating random colors.
 
 ## Purpose
 To help users explore different colors.
+## Usage
+Generate random colors and explore different color combinations.
