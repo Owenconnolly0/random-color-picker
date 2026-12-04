@@ -12,3 +12,5 @@ A simple tool for generating random colors.
 To help users explore different colors.
 ## Usage
 Generate random colors and explore different color combinations.
+## Example
+Generate a random color for a website background.
