@@ -14,3 +14,5 @@ To help users explore different colors.
 Generate random colors and explore different color combinations.
 ## Example
 Generate a random color for a website background.
+## Project Goals
+Make color discovery simple and enjoyable.
