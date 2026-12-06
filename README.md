@@ -16,3 +16,6 @@ Generate random colors and explore different color combinations.
 Generate a random color for a website background.
 ## Project Goals
 Make color discovery simple and enjoyable.
+## Key Benefits
+- Quick color exploration
+- Simple color selection
