@@ -19,3 +19,5 @@ Make color discovery simple and enjoyable.
 ## Key Benefits
 - Quick color exploration
 - Simple color selection
+## Future Improvements
+- Add color history tracking.
