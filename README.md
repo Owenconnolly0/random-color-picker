@@ -21,3 +21,5 @@ Make color discovery simple and enjoyable.
 - Simple color selection
 ## Future Improvements
 - Add color history tracking.
+## Usage Tips
+Save useful color codes for future reference.
