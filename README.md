@@ -23,3 +23,5 @@ Make color discovery simple and enjoyable.
 - Add color history tracking.
 ## Usage Tips
 Save useful color codes for future reference.
+## Testing Checklist
+- [ ] Verify that generated color codes are valid.
